@@ -1,6 +1,6 @@
 {
   "note": "Season rewards read by Fortnite Chest Tracker 1.0.4 and later. Add a week here (pictures in the rewards folder): the app shows it within an hour, without a new version. item: weekly-gold-outfit, weekly-pickaxe-backbling, weekly-vehicle-decal, weekly-jam-track, weekly-loading-screen or pirate-shop-access. kind: Outfit, Pickaxe, Back Bling, Car, Jam Track, Loading Screen or Item Shop.",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-29",
   "rewards": [
     {
       "id": "w3-outfit",
@@ -92,6 +92,47 @@
       "name": "Oscar's Wraps",
       "kind": "Loading Screen",
       "image": "https://raw.githubusercontent.com/raphvlrt/fortnite-chest-tracker/main/rewards/w4-loading-oscars-wraps.png"
+    },
+    {
+      "id": "w5-outfit",
+      "item": "weekly-gold-outfit",
+      "week": 5,
+      "name": "Solid Gold Captain X",
+      "kind": "Outfit",
+      "image": "https://raw.githubusercontent.com/raphvlrt/fortnite-chest-tracker/main/rewards/w5-outfit-solid-gold-captain-x.png"
+    },
+    {
+      "id": "w5-backbling",
+      "item": "weekly-pickaxe-backbling",
+      "week": 5,
+      "name": "Solid Gold Roasted Meat",
+      "kind": "Back Bling",
+      "image": "https://raw.githubusercontent.com/raphvlrt/fortnite-chest-tracker/main/rewards/w5-backbling-solid-gold-roasted-meat.png"
+    },
+    {
+      "id": "w5-vehicle",
+      "item": "weekly-vehicle-decal",
+      "week": 5,
+      "name": "Mercedes-AMG G 63",
+      "kind": "Car",
+      "extra": "+ Golden Llama Crew - Sleek decal",
+      "image": "https://raw.githubusercontent.com/raphvlrt/fortnite-chest-tracker/main/rewards/w5-vehicle-mercedes-amg-g63.webp"
+    },
+    {
+      "id": "w5-jam",
+      "item": "weekly-jam-track",
+      "week": 5,
+      "name": "I Follow Rivers (The Magician Remix)",
+      "kind": "Jam Track",
+      "image": "https://raw.githubusercontent.com/raphvlrt/fortnite-chest-tracker/main/rewards/w5-jam-i-follow-rivers-the-magician-remix.jpg"
+    },
+    {
+      "id": "w5-loading",
+      "item": "weekly-loading-screen",
+      "week": 5,
+      "name": "Jones and the Straw Hats",
+      "kind": "Loading Screen",
+      "image": "https://raw.githubusercontent.com/raphvlrt/fortnite-chest-tracker/main/rewards/w5-loading-jones-and-the-straw-hats.png"
     }
   ]
 }
